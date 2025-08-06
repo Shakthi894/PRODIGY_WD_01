@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Landing Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">
+      <div class="logo">
+  <img src="logo.png" alt="Prodigy Infotech Logo" />
+</div>
+
+    <ul class="nav-menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#about">About us</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </header>
+
+  <section class="hero section" id="home">
+    <h1>Welcome to the Landing Page</h1>
+    <p>Your smart destination for modern web solutions</p>
+    <a href="#features" class="cta-button">Explore Features</a>
+  </section>
+
+  <section class="section" id="features">
+    <h2>Features</h2>
+    <p>🔹 Responsive Design<br>🔹 Fixed Navbar<br>🔹 Interactive Hover Effects<br>🔹 Modern Animations</p>
+  </section>
+
+  <section class="about">
+  <h2>About Us</h2>
+  <p>We are a team of passionate developers...</p>
+</section>
+
+
+  <section class="section" id="contact">
+    <h2>Contact</h2>
+    <p>Email: contact@yourwebsite.com<br>Phone: +91 9876543210</p>
+  </section>
+
+  <script>
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener("click", function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+          behavior: "smooth"
+        });
+      });
+    });
+  </script>
+</body>
+</html>
